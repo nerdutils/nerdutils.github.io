@@ -2,6 +2,8 @@
 layout: page
 title: Python For Noobs
 permalink: /python/
+tools: [Python]
+description: Learn Python Even if you are an absolute Noob. Includes all of the basics, with completely RELATABLE examples that you can imply to real life. You don't even have to be a nerd! 
 ---
 ## Data-types
 

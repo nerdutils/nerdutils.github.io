@@ -4,4 +4,22 @@ title: Tutorials
 permalink: /tutorials/
 weight: 1
 ---
-{% include tutorials/index.html %}
+
+<div class="container">
+  <h1>Tutorials</h1>
+  <p>My collection of tutorials and guides.</p>
+
+  <div class="row">
+    {% for tutorial in site.tutorials %}
+      <div class="col-md-4 mb-4">
+        <div class="card h-100">
+          <div class="card-body">
+            <h4>{{ tutorial.title }}</h4>
+            <p>{{ tutorial.description }}</p>
+            <a href="{{ tutorial.url }}">Read more →</a>
+          </div>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</div>
