@@ -3,63 +3,141 @@ layout: page
 title: Python For Noobs - .md
 permalink: /python_md/
 ---
-# Python For Noobs
-<!-- if-else conditions, scope, loops, iterable items(lists, dicts, sets, tuples ), iterable functions, generator objects, functions, ternary functions, list comprehension, lambda functions-->
-
-1. Datatypes
-2. Variables
-3. Basic Functions
-4. if-else conditions
-5. Scope
-6. Loops
-7. Iterable Data types
-8. - lists
-   - sets
-   - tuples
-   - dicts
-
-   Generator Objects
-9. Functions
-
-![python logo](python.png) [www.python.org](https://commons.wikimedia.org/wiki/File:Python-logo-notext.svg), Public domain, via Wikimedia Commons
-
-- Wikimedia Commons for header image
-
-***
-
-
-
-### Data-types
+## Data-types
 
 Datatypes are basically forms of data used in a programming language. To put it simply, humans can understand about three: boolean, integer and linguistic. Python on the other hand uses: int(integers), float(decimal-numbers), bool(truth/false), lists, sets, tuples, dicts, generator and much more. To be specific it uses 15.
 
-\#to test what datatype something is we are using\
-\#the "type()" method in python\
-print(type(1))\
-print(type("Hello World"))\
-print(type(0.4))\
-print(type(\[1,2,3]))\
-print(type({1:"book1", 2:"book2"}))
+```python
+#to test what datatype something is we are using
 
-### Variables
+#the "type()" method in python
+
+print(type(1))
+
+print(type("Hello World"))
+
+print(type(0.4))
+
+print(type([1,2,3]))
+
+print(type({1:"book1", 2:"book2"}))
+```
+
+## Variables
 
 Variables can be thought of stickers taped to objects than boxes that contain the data. This is because the variable actually doesn't store the value but keeps where the object is in memory, when you create a variable python stores it in a dictionary(yes, it works like one), and then when you enter the variable name it looks at what the name is paired with in the dictionary which would be the memory adress of the object. Python's "dictionary" isn't that simple it is called a namespace but we will get to that later in "scope".
 
-\#variables have to follow naming conventions x = 2 y = "a string" z = 0.4 #these are wrong ways #13x = 23 #\_23 = 2 #for = 123 #in python you can't use reserved words(function names) #you can't use non-alphanumeric values #you can't start with a number #you can't have a space
+```python
+#variables have to follow naming conventions
+x  = 2
+y = "a string"
+z = 0.4
+#these are wrong ways
+#13x = 23
+#_23 = 2
+#for = 123
+#in python you can't use reserved words(function names)
+#you can't use non-alphanumeric values
+#you can't start with a number
+#you can't have a space
+```
 
-### Basic Functions
+## Basic Functions
 
 This is where we will be going over some basic python functions and maybe operator practices.
 
-\#To kick off, we will start with some math operators #to add two(or more) values, we can use regular old math symbols #here are a few: #addition: 1+1+3 a = 2+3 print(a+4+2) #subtraction: 2-3 a = 5-2-1 print(a-4) #division: 2/2 4/24 print(4/21) #multiplication: 8\*8 82\*3\*1\*4 print(42\*23) #modulo: 3%2 5%2 print(4%2) #round: round(42.234) print(round(2.41)) #floor: 3//2 5//2 print(342//234)
+```python
+#To kick off, we will start with some math operators
+
+#to add two(or more) values, we can use regular old math symbols
+
+#here are a few:
+
+#addition:
+1+1+3
+a = 2+3
+print(a+4+2)
+
+#subtraction:
+2-3
+a = 5-2-1
+print(a-4)
+
+#division:
+2/2
+4/24
+print(4/21)
+
+#multiplication:
+8*8
+82*3*1*4
+print(42*23)
+
+#modulo:
+3%2
+5%2
+print(4%2)
+
+#round:
+round(42.234)
+print(round(2.41))
+
+#floor:
+3//2
+5//2
+print(342//234)
+```
 
 Whew. That was enough math for today. Lets look at some other "real Functions"
 
-\#print(any valid datatype): print(1) print("hello world") print(\[1, "Your name", 3]) print(1+2) input("Tell the user what to type"): name = input("enter your name")) age = input("enter your age") #notice: the input function always gives you a string datatype, "1" and 1 may look like the same on the terminal, #but when you add them it will return 11 #len(any valid datatype with a legnth): print(len(\[1, 2, 3])) print(len("the-m-files")) print(len((1, 2, 3))) #set print(len) #type(dataype you don't know) #since we already know what this one #does we are going to skip this one #because i don't want to waste your time
+```python
+#print(any valid datatype):
+print(1)
+print("hello world")
+print([1, "Your name", 3])
+print(1+2)
 
-Ok, that was fun(i hope it was). now, we will get into how to convert between data-types. If you remember how i said that the "input" function only outputs string datatypes even if you asked for a number? and when you tried to add someone's age plus a random number for whatever reason it didn't work? Well now, we can make it work.
+input("Tell the user what to type"):
+name = input("enter your name"))
+age = input("enter your age")
+#notice: the input function always gives you a string datatype, "1" and 1 may look like the same on the terminal,
+#but when you add them it will return 11
 
-\#for now we will only learn to convert #between 3 datatypes and others later #int: #this basically makes it so that it converts other #datatypes into integers #(considering that they are valid inputs) age = int("13") print(age+1) #this wont work: print(int("the-m-files")) #str: #this converts datatypes to strings #considering that they are valid print(str(11)+"is my age")) #float: #this is really close to int, but only works with decimals(int only works with whole numbers) print(float("23.1342"))
+#len(any valid datatype with a legnth):
+
+print(len([1, 2, 3]))
+print(len("the-m-files"))
+print(len((1, 2, 3))) #set
+print(len)
+
+#type(dataype you don't know)
+#since we already know what this one
+#does we are going to skip this one
+#because i don't want to waste your time
+```
+
+```python
+#for now we will only learn to convert
+#between 3 datatypes and others later
+
+#int:
+#this basically makes it so that it converts other
+#datatypes into integers
+#(considering that they are valid inputs)
+age = int("13")
+print(age+1)
+#this wont work:
+print(int("the-m-files"))
+
+#str:
+#this converts datatypes to strings
+#considering that they are valid
+print(str(11)+"is my age"))
+
+#float:
+#this is really close to int, but only works with decimals(int only works with whole numbers)
+print(float("23.1342"))
+```
 
 Finally. WE are DONE! I know this has been a long section but we are done with the basics. I think we can conclude that you know how to do some basic stuff. With the things you have, I want you to go ahead and build your first project: make a small program that asks your age and calculates what year you were born on. if the age is greater than 110, print to the terminal: you are lying, you can't be that old and be good with devices.
 
@@ -67,11 +145,97 @@ Finally. WE are DONE! I know this has been a long section but we are done with t
 
 In python, there is a way to check whether or not to run a following peice of code. We can let your program decide what it should run based on what a set of conditions turn out to be. Enough talk and lets get coding
 
-\#If statements: if True: print("True is always True so this will print") #to tell python what code to run if a condition is met you have to indent all the lines on block per every layer of nesting. #the indented lines of code will be executed #to actuall make the if statements useful #we have to use boolean operators! #boolean operators are basically functions that return a true or false value when paired with stuff #here are a few boolean operators\*: # value == value: #this checks if two values are equal, returns true if yes and false if no #value < value: #this checks if an object is less than another #if it is less, it returns true and if not it returns false #value > value: #this checks if an object is greater than another. if yes returns true and if not returns false #value >= value: #this checks whether an object is greater or equal to the other object. if yes, that means that it will return true, if not it will return false. #value <= value: #this checks whether an object is less than or equal to another object. If yes, that means taht it will return true and if not it returns False #value != value: #this checks whether an object is NOT equal to another object. #Ok, now get ready for keywords #and: #this keyword makes it so that you can combine multiple boolean statements and all of them have to return true for the if statement to execute. print(1 == 1 and 2 != 1 and "the-m-files" == "the-m-files") age = 13 sleeps_with_blankie = False if age > 12 and sleeps_with_blankie == False: print("You are a mature teenager") #or: #this keyword also lets you combine multiple boolean statements but unlike the "and" keyword, this only cares if one of the combined bool statements return true and then the entire if conditions resolves to true and executes password = "password" if password == "password" or password == 123: print("Password too common, please choose another")
+```python
+  #If statements:
+  if True:
+    print("True is always True so this will print")
+  #to tell python what code to run if a condition is met you have to indent all the lines on block per every layer of nesting.
+  #the indented lines of code will be executed
+
+  #to actuall make the if statements useful
+  #we have to use boolean operators!
+  #boolean operators are basically functions that return a true or false value when paired with stuff
+
+  #here are a few boolean operators*:
+
+  # value == value:
+  #this checks if two values are equal, returns true if yes and false if no
+
+  #value < value:
+  #this checks if an object is less than another
+  #if it is less, it returns true and if not it returns false
+
+  #value > value:
+  #this checks if an object is greater than another. if yes returns true and if not returns false
+
+  #value >= value:
+  #this checks whether an object is greater or equal to the other object. if yes, that means that it will return true, if not it will return false.
+
+  #value <= value:
+  #this checks whether an object is less than or equal to another object. If yes, that means taht it will return true and if not it returns False
+
+  #value != value:
+  #this checks whether an object is NOT equal to another object.
+
+  #Ok, now get ready for keywords
+
+  #and:
+  #this keyword makes it so that you can combine multiple boolean statements and all of them have to return true for the if statement to execute.
+  print(1 == 1 and 2 != 1 and "the-m-files" == "the-m-files")
+
+  age = 13
+  sleeps_with_blankie = False
+  if age > 12 and sleeps_with_blankie == False:
+    print("You are a mature teenager")
+
+#or:
+#this keyword also lets you combine multiple boolean statements but unlike the "and" keyword, this only cares if one of the combined bool statements return true and then the entire if conditions resolves to true and executes
+
+password = "password"
+if password == "password" or password == 123:
+  print("Password too common, please choose another")
+```
 
 Ok, that is a good chunk of stuff we covered. Oh, yeah? what were you asking? "Is this section over?" No, hAHahA. This is just the beggining. This is actually when the lesson starts. All the stuff you were reading before this part were just background knowledge to understand what is going to happen...
 
-\#Layering If statements... #off the bat, we are starting with the basic if. #if: movie = "R" #rated age = 10 if movie == "R" and age <= 17: print("You are good to watch this movie") #that was a good if statement but what if we #want more? We know that the audience is not #17, so what if you want to print something else #that is were we can sneak in else. #else: if movie == "R" and age <= 17: print("You are good to watch this movie") else: print("Nice try kid, but you can't watch this movie") #Ok, but what about all the other conditions #that could happen, we know that the kid can either be 17 or not, but what about a different scenario? #well, that is why we have our trusty, old elif: flower = "Daisy" if flower == "Poppy": print("This is a poppy") elif flower == "Tulip": print("This is a tulip") else: print("This is a Daisy")
+```python
+#Layering If statements...
+
+#off the bat, we are starting with the basic if.
+#if:
+
+movie = "R" #rated
+age = 10
+
+if movie == "R" and age <= 17:
+  print("You are good to watch this movie")
+
+#that was a good if statement but what if we
+#want more? We know that the audience is not
+#17, so what if you want to print something else
+#that is were we can sneak in else.
+
+#else:
+
+if movie == "R" and age <= 17:
+  print("You are good to watch this movie")
+else:
+  print("Nice try kid, but you can't watch this movie")
+
+#Ok, but what about all the other conditions
+#that could happen, we know that the kid can either be 17 or not, but what about a different scenario?
+
+#well, that is why we have our trusty, old elif:
+
+flower = "Daisy"
+
+if flower == "Poppy":
+  print("This is a poppy")
+elif flower == "Tulip":
+  print("This is a tulip")
+else:
+  print("This is a Daisy")
+```
 
 God, dammit. That is the bare minimum amount of stuff I can teach you before I stopped making sense! I guess its alright. For a begginer its good to stop there without going too deep into system architectures and other shebang full of nonsense that sometimes even I don't understand.
 
@@ -83,11 +247,7 @@ In python there are some variable naming practices that you should follow, which
 
 scope is basically, the area where you don't have to specify which namespace to get the variable's data from. Namespace is the phonebook per scope.
 
-<!-- this part has inline css so that the external doesn't have any influence in it -->
-
-<!-- HTML generated using hilite.me -->
-
-```
+```python
 #a scope in python is the namespace which variable share, python can have many namespaces across levels of nestedness.
 #you can't use a variable in a lower nested level in a level above it but can use variables from higher levels lower.
 
@@ -105,7 +265,6 @@ def sayage():
 #so that is how these to will work:
 print(age)
 print(sayage())
-
 
 #but then how does this work:
 
@@ -127,7 +286,6 @@ def sayage():
     age = 10 #and this age is a local variables
     return age
 
-
 #-----------------------------#
 #             LEGB            #
 #-----------------------------#
@@ -135,7 +293,6 @@ def sayage():
 #LEGB, is the rule python uses to search for a variable/constant in localscopes
 #it stands for local, enclosing, global and built-in. it will search for that variable in that order and when it finds it, it will stop
 #if it doesn't recongnize any of that(doesn't find it) it will return a notfound error.
-
 
 #here is a small sample that will explain it to you:
 
@@ -168,7 +325,6 @@ def outer():
 #this time it will return 10 because it didn't find it in the local scope so it searches up and finds x=10 so it returns that.
 print(outer())
 
-
 #and finally if we had already defined x outside of the function it will just use that(global level)
 
 x = 15
@@ -185,15 +341,11 @@ def outer():
 print(outer())
 ```
 
-###### https\://hilite.me/ --> credits for making my source code html highlited: [Click to View my github Source code](https://github.com/the-m-files/Python-devlogs/blob/main/Day75-scope.py)
-
-### Loops
+## Loops
 
 Loops in python are self explanatory, a loop is a peice of code that keeps executing a certain number of times, in python you can either loop through an iterable like a string, list, or dict or using the range keyoword we can iterate over a range of numbers and do something.
 
-<!-- HTML generated using hilite.me -->
-
-```
+```python
 #the first type of loops are iterables, lets see how they work
 #lets use a string to keep things easy
 
@@ -218,7 +370,6 @@ for grade in grades:
   else:
     print("Passes")
 
-
 #and finally here is the one with range:
 
 for i in range(0, 10):
@@ -226,15 +377,11 @@ for i in range(0, 10):
     print(i, "is even")
 ```
 
-###### here is my sourcecode link" [My github sourcecode](https://github.com/the-m-files/Python-devlogs/blob/main/miscellaneous-loops.py)
-
 ### Lists Basic
 
 Lists are exactly like what they sound like. they are just lists, that can contain almost any object in them, have a lot of aplication uses and are mostly a begginers guide to more advanced datastructures.
 
-<!-- HTML generated using hilite.me -->
-
-```
+```python
 #lists
 #lists are the most basic and begginer friendliest type of iterable, 
 
@@ -263,20 +410,13 @@ print(mylist+random)
 #to insert an element in a specific position we can use the insert property
 
 mylist.insert(2, "this was inserted at line 28")
-
-
-  
 ```
-
-###### Source code is from my repo:[link to github page](miscellaneous-basic-list-stuff.py)
 
 ### Sets
 
 Sets originate from a mathematical standpoint. A set in mathamatics is basically a group elements or objects that all have something in common(yes nothing in common is something too). Meaning that sets can't have elements or objects that repeat or there aren't any indexes. they have their own operation systems but i am not going to cover those because those are not begginer level even though they are easy.
 
-<!-- HTML generated using hilite.me -->
-
-```
+```python
 #alrighto, we are at sets now!
 
 #so sets in python are basically just a combination of unordered items, meaning that they don't have
@@ -309,15 +449,11 @@ nums.discard(99)  # No error
 nums.remove(20)   # Removes 20; nums is now {10, 30}
 ```
 
-###### Source code is from my repo:[link to github page](miscellaneous-sets.py)
-
-### Tuples
+## Tuples
 
 Tuples in python are basically a group of elements in a ceratin order, thats all they are. They also happen to be hashable and are heterogenous(they can store other datatypes).
 
-<!-- HTML generated using hilite.me -->
-
-```
+```python
 #this is about tuples basically
 
 #here are the requirements to be a tuple:
@@ -339,15 +475,11 @@ lat, lon = coordinates
 print(lat)  # Output: 34.05
 ```
 
-###### here is my sourcecode on github:[click to open](https://github.com/the-m-files/Python-devlogs/blob/miscellaneous/miscellaneous-basic-tuples.py)
-
-### Dictionaries(dict)
+## Dictionaries(dict)
 
 In python there is a datatype called a dictionary, a dictionary is supposed to store key-value pairs and retrieve the value if you give it the key. They are called hashmaps or hashtables in other langauges because they use a hash to calculate where th item is in memory. They take a lot of memory than lists but are really fast even if there are a million items
 
-<!-- HTML generated using hilite.me -->
-
-```
+```python
 #dicts are literally just real life dicts but they work a bit differently
 
 #here are the quilifactions to a dict:
@@ -391,9 +523,7 @@ print(subjects)
 
 In python a generator object is a memory location that holds data. It loads the data lazily meaning that it only goes and gets it when you request it, We can't read a generator object with our eyes we need to unpack it or keep requesting stuff.
 
-<!-- HTML generated using hilite.me -->
-
-```
+```python
 #A generator object basically loads items lazily, meaning it only gives it upon request.
 #you just can't read a generator object by looking at it because it is just a memory address
 #you have to unpack it or get a certain value.
@@ -417,17 +547,13 @@ print(next(generator))
 print(list(generator))
 ```
 
-###### here is my github sourcecode: [Click To Open](https://github.com/the-m-files/Python-devlogs/blob/miscellaneous/miscellaneous-basic-generator.py)
-
-### Functions
+## Functions
 
 Finally, we are at the last part. This is where we will be going over functions very briefly(not that deeply) and make our own custom functions while learning how they work
 
 In python a function is only ran when it is invoked with its respected arguments. Meaning you can store a function to a variable and then invoke the variable which will run the function. This is object oriented programming side but we will stop here before it gets too complex
 
-<!-- HTML generated using hilite.me -->
-
-```
+```python
 #Today we are continueing our last lesson. and learning about mostly two things. The "return" keyword and default function values
 
 #to understand why we need the return value here is a good example:
@@ -468,5 +594,3 @@ print(repeat_str("Classified_str", 4))
 
 # by adding ":" after the attrubute you can specify what type of value you are expecting and adding -> lets you decide what type of value the function will give back
 ```
-
-###### here is my github sourcecode link: [Click to open](https://github.com/the-m-files/Python-devlogs/blob/main/Day3-Function-cont.py)
