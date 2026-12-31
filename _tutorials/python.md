@@ -1,7 +1,7 @@
 ---
 layout: page
-title: Python For Noobs - .md
-permalink: /python_md/
+title: Python For Noobs
+permalink: /python/
 ---
 ## Data-types
 

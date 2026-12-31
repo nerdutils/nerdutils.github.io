@@ -59,6 +59,10 @@ collections:
   gallery:
     output: true
     permalink: /:collection/:name/
+  tutorials:
+    output: true
+    permalink: /:collection/:name/
+  
 
 
 ### Disqus ###
