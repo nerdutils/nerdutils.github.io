@@ -1,1 +1,679 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&family=Geostar&family=Redaction+50:ital,wght@0,400;0,700;1,400&family=Tiro+Devanagari+Sanskrit:ital@0;1&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div class="header">
+      <h1>Py<span class="bluepart">thon</span> <span class="noobs">For Noobs</span></h1>
+    </div>
+  <div class="wrapper2">
+        <div class="navbar">
+      <a href="index.html">Home</a>
+      <a href="other_sources.html">Other Useful Sources</a>
+      <a href="author.html">About The Author</a>
+    </div>
+  </div>
+    <br>
+<!-- if-else conditions, scope, loops, iterable items(lists, dicts, sets, tuples ), iterable functions, generator objects, functions, ternary functions, list comprehension, lambda functions-->
+    <div class="wrapper1">
+    <div class="table-of-contents">
+      <ol>
+        <li>Datatypes</li>
+        <li>Variables</li>
+        <li>Basic Functions</li>
+        <li>if-else conditions</li>
+        <li>Scope</li>
+        <li>Loops</li>
+        <li>Iterable Data types</li>
+        <ul>
+          <li>lists</li>
+          <li>sets</li>
+          <li>tuples</li>
+          <li>dicts</li>
+      </ul>
+        <li>Generator Objects</li>
+        <li>Functions</li>
+      </ol>
+    </div>
+      <div class="python-image-wrapper">
+     <img src="python.png" alt="python logo" class="python-logo">
+<a href="https://commons.wikimedia.org/wiki/File:Python-logo-notext.svg">www.python.org</a>, Public domain, via Wikimedia Commons
+      </div>
 
+    </div>
+  <div class="credits">
+    <ul>
+      Wikimedia Commons for header image
+    </ul>
+  </div>
+    <hr>
+    <br>
+    <div class="topic-card">
+    <h3 class="topic">Data-types</h3>
+    <p class="explainer">Datatypes are basically forms of data used in a programming language. To put it simply, humans can understand about three: boolean, integer and linguistic. Python on the other hand uses: int(integers), float(decimal-numbers), bool(truth/false), lists, sets, tuples, dicts, generator and much more. To be specific it uses 15.</p>
+      <div class="code">
+      #to test what datatype something is we are using<br>
+      #the "type()" method in python<br>
+      print(type(1))<br>
+      print(type(<span class="string">"Hello World"</span>))<br>
+      print(type(0.4))<br>
+      print(type([1,2,3]))<br>
+      print(type({1:<span class="string">"book1"</span>, 2:<span class="string">"book2"</span>}))<br>
+      </div>
+    
+    </div>
+    <div class="topic-card">
+    <h3 class="topic">Variables</h3>
+    <p class="explainer">Variables can be thought of stickers taped to objects than boxes that contain the data. This is because the variable actually doesn't store the value but keeps where the object is in memory, when you create a variable python stores it in a dictionary(yes, it works like one), and then when you enter the variable name it looks at what the name is paired with in the dictionary which would be the memory adress of the object. Python's "dictionary" isn't that simple it is called a namespace but we will get to that later in "scope".</p>
+      
+    <div class="code">
+      #variables have to follow naming conventions
+      x  = 2
+      y = <span class="string">"a string"</span>
+      z = 0.4
+      #these are wrong ways
+      #13x = 23
+      #_23 = 2
+      #for = 123
+      #in python you can't use reserved words(function names)
+      #you can't use non-alphanumeric values
+      #you can't start with a number
+      #you can't have a space
+    </div>
+    </div>
+    <div class="topic-card">
+    <h3 class="topic">Basic Functions</h3>
+    <p class="explainer">This is where we will be going over some basic python functions and maybe operator practices.</p>
+      
+    <div class="code">
+      #To kick off, we will start with some math operators
+
+      #to add two(or more) values, we can use regular old math symbols
+
+      #here are a few:
+
+      #addition:
+      1+1+3
+      a = 2+3
+      print(a+4+2)
+
+      #subtraction:
+      2-3
+      a = 5-2-1
+      print(a-4)
+
+      #division:
+      2/2
+      4/24
+      print(4/21)
+
+      #multiplication:
+      8*8
+      82*3*1*4
+      print(42*23)
+
+      #modulo:
+      3%2
+      5%2
+      print(4%2)
+
+      #round:
+      round(42.234)
+      print(round(2.41))
+
+      #floor:
+      3//2
+      5//2
+      print(342//234)
+    </div>
+
+      <p class="explainer">
+        Whew. That was enough math for today. 
+        Lets look at some other "real Functions"
+      </p>
+      <div class="code">
+      #print(any valid datatype):
+      print(1)
+      print(<span class="string">"hello world"</span>)
+      print([1, <span class="string">"Your name"</span>, 3])
+      print(1+2)
+
+      input(<span class="string">"Tell the user what to type"</span>):
+      name = input(<span class="string">"enter your name"</span>))
+      age = input(<span class="string">"enter your age"</span>)
+      #notice: the input function always gives you a string datatype, <span class="string">"1"</span> and 1 may look like the same on the terminal, 
+      #but when you add them it will return 11
+      
+      #len(any valid datatype with a legnth):
+      
+      print(len([1, 2, 3]))
+      print(len(<span class="string">"the-m-files"</span>)) 
+      print(len((1, 2, 3))) #set
+      print(len)
+
+      #type(dataype you don't know)
+      #since we already know what this one
+      #does we are going to skip this one
+      #because i don't want to waste your time
+      
+      </div>
+      <div class="explainer">
+        Ok, that was fun(i hope it was). now, 
+        we will get into how to convert between
+        data-types. If you remember how i said
+        that the "input" function only
+        outputs string datatypes even if you 
+        asked for a number? and when you
+        tried to add someone's age plus
+        a random number for whatever reason it didn't work?
+        Well now, we can make it work.
+
+        <div class="code">
+        #for now we will only learn to convert
+        #between 3 datatypes and others later
+    
+        #int:
+        #this basically makes it so that it converts other
+        #datatypes into integers
+        #(considering that they are valid inputs)
+        age = int(<span class="string">"13"</span>)
+        print(age+1)
+        #this wont work:
+        print(int(<span class="string">"the-m-files"</span>))
+
+        #str:
+        #this converts datatypes to strings 
+        #considering that they are valid
+        print(str(11)+<span class="string">"is my age"</span>))
+
+        #float:
+        #this is really close to int, but only works with decimals(int only works with whole numbers)
+        print(float(<span class="string">"23.1342"</span>))
+          </div>
+
+        <p class="explainer">Finally. WE are DONE! I know this has been a long section but we are done with the basics. I think we can conclude that you know how to do some basic stuff. With the things you have, I want you to go ahead and build your first project: make a small program that asks your age and calculates what year you were born on. if the age is greater than 110, print to the terminal: you are lying, you can't be that old and be good with devices. </p>
+      </div>
+
+      <div class="topic-card">
+        <h3 class="topic">If-Else conditions</h3>
+     
+      <p class="explainer">In python, there is a way
+      to check whether or not to run a following peice of code. We can let your program decide what it should run based on what a set of conditions turn out to be. Enough talk and lets get coding</p>
+        <div class="code">
+          #If statements:
+          if True:
+            print(<span class="string">"True is always True so this will print"</span>)
+          #to tell python what code to run if a condition is met you have to indent all the lines on block per every layer of nesting.
+          #the indented lines of code will be executed
+
+
+          #to actuall make the if statements useful
+          #we have to use boolean operators!
+          #boolean operators are basically functions that return a true or false value when paired with stuff
+
+          #here are a few boolean operators*:
+
+          # value == value:
+          #this checks if two values are equal, returns true if yes and false if no
+
+          #value &lt; value:
+          #this checks if an object is less than another
+          #if it is less, it returns true and if not it returns false
+
+          #value &gt; value:
+          #this checks if an object is greater than another. if yes returns true and if not returns false
+
+          #value &gt;= value:
+          #this checks whether an object is greater or equal to the other object. if yes, that means that it will return true, if not it will return false.
+
+          #value &lt;= value:
+          #this checks whether an object is less than or equal to another object. If yes, that means taht it will return true and if not it returns False
+
+          #value != value:
+          #this checks whether an object is NOT equal to another object.
+
+          #Ok, now get ready for keywords
+
+          #and:
+          #this keyword makes it so that you can combine multiple boolean statements and all of them have to return true for the if statement to execute.
+          print(1 == 1 and 2 != 1 and <span class="string">"the-m-files"</span> == <span class="string">"the-m-files"</span>)
+
+          age = 13
+          sleeps_with_blankie = False
+          if age &gt; 12 and sleeps_with_blankie == False:
+            print("You are a mature teenager")
+
+        #or: 
+        #this keyword also lets you combine multiple boolean statements but unlike the <span class="string>">"and"</span> keyword, this only cares if one of the combined bool statements return true and then the entire if conditions resolves to true and executes
+
+        password = <span class="string">"password"</span>
+        if password == <span class="string">"password"</span> or password == <span class="string">123</span>:
+          print(<span class="string">"Password too common, please choose another"</span>)
+          </div>
+            
+        <p class="explain">Ok, that is a good chunk of stuff we covered. Oh, yeah? what were you asking? "Is this section over?" No, hAHahA. This is just the beggining. This is actually when the lesson starts. All the stuff you were reading before this part were just background knowledge to understand what is going to happen...</p>
+
+        <div class="code">
+          #Layering If statements...
+
+          #off the bat, we are starting with the basic if.
+          #if:
+
+          movie = <span class="string">"R"</span> #rated
+          age = 10
+
+          if movie == <span class="string">"R"</span> and age &lt;= 17:
+            print(<span class="string">"You are good to watch this movie"</span>)
+
+          #that was a good if statement but what if we
+          #want more? We know that the audience is not
+          #17, so what if you want to print something else
+          #that is were we can sneak in else.
+
+          #else:
+
+          if movie == <span class="string">"R"</span> and age &lt;= 17:
+            print(<span class="string">"You are good to watch this movie"</span>)
+          else:
+            print(<span class="string">"Nice try kid, but you can't watch this movie"</span>)
+
+          #Ok, but what about all the other conditions
+          #that could happen, we know that the kid can either be 17 or not, but what about a different scenario?
+
+          #well, that is why we have our trusty, old elif:
+
+          
+          flower = <span class="string">"Daisy"</span>
+
+          if flower == <span class="string">"Poppy"</span>:
+            print(<span class="string">"This is a poppy"</span>)
+          elif flower == <span class="string">"Tulip"</span>:
+            print(<span class="string">"This is a tulip"</span>)
+          else:
+            print(<span class="string">"This is a Daisy"</span>)
+        </div>
+
+        <p class="explain">God, dammit. That is the 
+        bare minimum amount of stuff I can teach you before I stopped making sense! I guess its alright. For a begginer its good to stop there without going too deep into system architectures and other shebang full of nonsense that sometimes even I don't understand.</p>
+       </div>
+
+      <div class="topic-card">
+        <h3 class="topic">Scope</h3>
+        <p class="explain">So, once again we meet?(variables asking you). Anyways, you know how I said we will be coming back to that part where I was talking about some dictionaries, variables address, python finding variables in an order? Well! it is your lucky day because I will be ranting about how that thing works!</p>
+
+        <p class="explain">In python there are some variable naming practices that you should follow, which I already talked about. Here is the important thing though: the difference between namespaces and scopes. A lot of programmers(begginers) usually use them interchangebly but they mean different things. A namespace is like a phonebook. It has the person's house and their number, only in our case that number is the location where our value/data is stored and the person's name is the variable's name. If we want to know the value of x and use it in our program, the python interpreter finds it in that phonebook and them go gets the data from the house. A scope though is like the neighborhood the phonebook covers. Lets say you are living in a different city, and want to get data from a person's house living in neighborhood x. you give the magical mailman(python) the persons name in that neighborhood and expect him to go to that person's house and get the data back to you. He obviously can't do that becuase there might be a person with the same name in your neighbor hood, and he wouldn't know where to start searching. To make him do his job you would have to give him where it is located, right? and thats what they basically mean. namespace:think of phonebook, where the names are stored. Scope: think of until where the phonebook covers.</p>
+
+        <p class="explain">scope is basically, the area where you don't have to specify which namespace to get the variable's data from. Namespace is the phonebook per scope.</p>
+<!-- this part has inline css so that the external doesn't have any influence in it -->
+        <!-- HTML generated using hilite.me --><div style="background: #0d1117; overflow:auto;width:auto;border:solid gray;border-width:.1em .1em .1em .8em;padding:.2em .6em;"><pre style="margin: 0; line-height: 125%;"><span></span><span style="color: #8B949E; font-style: italic">#a scope in python is the namespace which variable share, python can have many namespaces across levels of nestedness.</span>
+<span style="color: #8B949E; font-style: italic">#you can&#39;t use a variable in a lower nested level in a level above it but can use variables from higher levels lower.</span>
+
+<span style="color: #8B949E; font-style: italic">#here are some usecases:</span>
+
+<span style="color: #E6EDF3">age</span> <span style="color: #FF7B72; font-weight: bold">=</span> <span style="color: #A5D6FF">12</span>
+
+<span style="color: #FF7B72">def</span><span style="color: #6E7681"> </span><span style="color: #D2A8FF; font-weight: bold">sayage</span><span style="color: #E6EDF3">():</span>
+    <span style="color: #E6EDF3">age</span> <span style="color: #FF7B72; font-weight: bold">=</span> <span style="color: #A5D6FF">10</span>
+    <span style="color: #FF7B72">return</span> <span style="color: #E6EDF3">age</span>
+
+<span style="color: #8B949E; font-style: italic">#notice, there are actually two varaibles named age and each store a different value.</span>
+<span style="color: #8B949E; font-style: italic">#you aren&#39;t changing the value of age from above but simply restoring one from below:</span>
+
+<span style="color: #8B949E; font-style: italic">#so that is how these to will work:</span>
+<span style="color: #E6EDF3">print(age)</span>
+<span style="color: #E6EDF3">print(sayage())</span>
+
+
+<span style="color: #8B949E; font-style: italic">#but then how does this work:</span>
+
+<span style="color: #8B949E; font-style: italic">#well, first python searches for age in it&#39;s current namespace(local scope) and then if it didn&#39;t find it, it will look someplace else.</span>
+<span style="color: #E6EDF3">age</span> <span style="color: #FF7B72; font-weight: bold">=</span> <span style="color: #A5D6FF">12</span>
+
+<span style="color: #8B949E; font-style: italic">#so this is the age from the main level:</span>
+<span style="color: #FF7B72">def</span><span style="color: #6E7681"> </span><span style="color: #D2A8FF; font-weight: bold">sayage</span><span style="color: #E6EDF3">():</span>
+    <span style="color: #FF7B72">return</span> <span style="color: #E6EDF3">age</span>
+
+<span style="color: #E6EDF3">print(age)</span>
+<span style="color: #E6EDF3">print(sayage())</span>
+
+<span style="color: #8B949E; font-style: italic">#so here is a simple thing:</span>
+
+<span style="color: #E6EDF3">age</span> <span style="color: #FF7B72; font-weight: bold">=</span> <span style="color: #A5D6FF">12</span> <span style="color: #8B949E; font-style: italic"># is a global variable</span>
+
+<span style="color: #FF7B72">def</span><span style="color: #6E7681"> </span><span style="color: #D2A8FF; font-weight: bold">sayage</span><span style="color: #E6EDF3">():</span>
+    <span style="color: #E6EDF3">age</span> <span style="color: #FF7B72; font-weight: bold">=</span> <span style="color: #A5D6FF">10</span> <span style="color: #8B949E; font-style: italic">#and this age is a local variables</span>
+    <span style="color: #FF7B72">return</span> <span style="color: #E6EDF3">age</span>
+
+
+<span style="color: #8B949E; font-style: italic">#-----------------------------#</span>
+<span style="color: #8B949E; font-style: italic">#             LEGB            #</span>
+<span style="color: #8B949E; font-style: italic">#-----------------------------#</span>
+
+<span style="color: #8B949E; font-style: italic">#LEGB, is the rule python uses to search for a variable/constant in localscopes</span>
+<span style="color: #8B949E; font-style: italic">#it stands for local, enclosing, global and built-in. it will search for that variable in that order and when it finds it, it will stop</span>
+<span style="color: #8B949E; font-style: italic">#if it doesn&#39;t recongnize any of that(doesn&#39;t find it) it will return a notfound error.</span>
+
+
+<span style="color: #8B949E; font-style: italic">#here is a small sample that will explain it to you:</span>
+
+<span style="color: #FF7B72">def</span><span style="color: #6E7681"> </span><span style="color: #D2A8FF; font-weight: bold">outer</span><span style="color: #E6EDF3">():</span>
+    <span style="color: #E6EDF3">x</span> <span style="color: #FF7B72; font-weight: bold">=</span> <span style="color: #A5D6FF">10</span>
+
+    <span style="color: #FF7B72">def</span><span style="color: #6E7681"> </span><span style="color: #D2A8FF; font-weight: bold">inner</span><span style="color: #E6EDF3">():</span>
+        <span style="color: #E6EDF3">x</span> <span style="color: #FF7B72; font-weight: bold">=</span> <span style="color: #A5D6FF">5</span>
+        <span style="color: #FF7B72">return</span> <span style="color: #E6EDF3">x</span>
+
+    <span style="color: #FF7B72">return</span> <span style="color: #E6EDF3">inner()</span>
+
+<span style="color: #8B949E; font-style: italic">#so suppose what do you think will happen if we do this:</span>
+<span style="color: #E6EDF3">print(outer())</span>
+
+<span style="color: #8B949E; font-style: italic">#well, the reason it returns 5 is because when python searches for x from line 60 it finds x = 5 in local scope so it just returns that</span>
+<span style="color: #8B949E; font-style: italic">#and since outer returns whatever the return value of inner is it will print 5</span>
+
+<span style="color: #8B949E; font-style: italic">#but suppose we remove the x = 5 from the inner:</span>
+
+<span style="color: #FF7B72">def</span><span style="color: #6E7681"> </span><span style="color: #D2A8FF; font-weight: bold">outer</span><span style="color: #E6EDF3">():</span>
+    <span style="color: #E6EDF3">x</span> <span style="color: #FF7B72; font-weight: bold">=</span> <span style="color: #A5D6FF">10</span>
+
+    <span style="color: #FF7B72">def</span><span style="color: #6E7681"> </span><span style="color: #D2A8FF; font-weight: bold">inner</span><span style="color: #E6EDF3">():</span>
+
+        <span style="color: #FF7B72">return</span> <span style="color: #E6EDF3">x</span>
+
+    <span style="color: #FF7B72">return</span> <span style="color: #E6EDF3">inner()</span>
+
+<span style="color: #8B949E; font-style: italic">#this time it will return 10 because it didn&#39;t find it in the local scope so it searches up and finds x=10 so it returns that.</span>
+<span style="color: #E6EDF3">print(outer())</span>
+
+
+<span style="color: #8B949E; font-style: italic">#and finally if we had already defined x outside of the function it will just use that(global level)</span>
+
+<span style="color: #E6EDF3">x</span> <span style="color: #FF7B72; font-weight: bold">=</span> <span style="color: #A5D6FF">15</span>
+
+<span style="color: #FF7B72">def</span><span style="color: #6E7681"> </span><span style="color: #D2A8FF; font-weight: bold">outer</span><span style="color: #E6EDF3">():</span>
+
+    <span style="color: #FF7B72">def</span><span style="color: #6E7681"> </span><span style="color: #D2A8FF; font-weight: bold">inner</span><span style="color: #E6EDF3">():</span>
+
+        <span style="color: #FF7B72">return</span> <span style="color: #E6EDF3">x</span>
+
+    <span style="color: #FF7B72">return</span> <span style="color: #E6EDF3">inner()</span>
+
+<span style="color: #8B949E; font-style: italic">#so this time when invoking outer we get 15</span>
+<span style="color: #E6EDF3">print(outer())</span>
+</pre></div>
+<h6>https://hilite.me/ --&gt; credits for making my source code html highlited: <a href="https://github.com/the-m-files/Python-devlogs/blob/main/Day75-scope.py">Click to View my github Source code</a> </h6>
+
+      </div>
+      
+    </div>
+
+    <div class="topic-card">
+      <h3 class="topic">Loops</h3>
+      <p class="explain">Loops in python are self explanatory, a loop is a peice of code that keeps executing a certain number of times, in python you can either loop through an iterable like a string, list, or dict or using the range keyoword we can iterate over a range of numbers and do something.</p>
+
+      <!-- HTML generated using hilite.me --><div style="background: #0d1117; overflow:auto;width:auto;border:solid gray;border-width:.1em .1em .1em .8em;padding:.2em .6em;"><pre style="margin: 0; line-height: 125%;"><span></span><span style="color: #8B949E; font-style: italic">#the first type of loops are iterables, lets see how they work</span>
+<span style="color: #8B949E; font-style: italic">#lets use a string to keep things easy</span>
+
+<span style="color: #E6EDF3">name</span> <span style="color: #FF7B72; font-weight: bold">=</span> <span style="color: #E6EDF3">input(</span><span style="color: #A5D6FF">&quot;enter your name to check how many letter &#39;a&#39; there are: &quot;</span><span style="color: #E6EDF3">)</span>
+<span style="color: #E6EDF3">a_in_name</span> <span style="color: #FF7B72; font-weight: bold">=</span> <span style="color: #A5D6FF">0</span>
+<span style="color: #FF7B72">for</span> <span style="color: #E6EDF3">letter</span> <span style="color: #FF7B72; font-weight: bold">in</span> <span style="color: #E6EDF3">name:</span>
+  <span style="color: #FF7B72">if</span> <span style="color: #E6EDF3">letter</span> <span style="color: #FF7B72; font-weight: bold">==</span> <span style="color: #A5D6FF">&quot;a&quot;</span> <span style="color: #FF7B72; font-weight: bold">or</span> <span style="color: #E6EDF3">letter</span> <span style="color: #FF7B72; font-weight: bold">==</span> <span style="color: #A5D6FF">&quot;A&quot;</span><span style="color: #E6EDF3">:</span>
+    <span style="color: #E6EDF3">a_in_name</span> <span style="color: #FF7B72; font-weight: bold">+=</span><span style="color: #A5D6FF">1</span>
+<span style="color: #E6EDF3">print(a_in_name)</span>
+
+<span style="color: #8B949E; font-style: italic">#there is an easier method called &quot;count()&quot; but obviosly my students didn&#39;t know it</span>
+
+<span style="color: #E6EDF3">print(name</span><span style="color: #FF7B72; font-weight: bold">.</span><span style="color: #E6EDF3">count(</span><span style="color: #A5D6FF">&quot;a&quot;</span><span style="color: #E6EDF3">))</span>
+
+<span style="color: #8B949E; font-style: italic">#coming back to the loops again, here is an example with a list:</span>
+
+<span style="color: #E6EDF3">grades</span> <span style="color: #FF7B72; font-weight: bold">=</span> <span style="color: #E6EDF3">[</span><span style="color: #A5D6FF">100</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">78</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">89</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">94</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">99</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">65</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">90</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">80</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">55</span><span style="color: #E6EDF3">]</span>
+
+<span style="color: #FF7B72">for</span> <span style="color: #E6EDF3">grade</span> <span style="color: #FF7B72; font-weight: bold">in</span> <span style="color: #E6EDF3">grades:</span>
+  <span style="color: #FF7B72">if</span> <span style="color: #E6EDF3">grade</span> <span style="color: #FF7B72; font-weight: bold">&lt;</span> <span style="color: #A5D6FF">55</span><span style="color: #E6EDF3">:</span>
+    <span style="color: #E6EDF3">print(</span><span style="color: #A5D6FF">&quot;Failure&quot;</span><span style="color: #E6EDF3">)</span>
+  <span style="color: #FF7B72">else</span><span style="color: #E6EDF3">:</span>
+    <span style="color: #E6EDF3">print(</span><span style="color: #A5D6FF">&quot;Passes&quot;</span><span style="color: #E6EDF3">)</span>
+
+
+<span style="color: #8B949E; font-style: italic">#and finally here is the one with range:</span>
+
+<span style="color: #FF7B72">for</span> <span style="color: #E6EDF3">i</span> <span style="color: #FF7B72; font-weight: bold">in</span> <span style="color: #E6EDF3">range(</span><span style="color: #A5D6FF">0</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">10</span><span style="color: #E6EDF3">):</span>
+  <span style="color: #FF7B72">if</span> <span style="color: #E6EDF3">i</span><span style="color: #FF7B72; font-weight: bold">%</span><span style="color: #A5D6FF">2</span><span style="color: #FF7B72; font-weight: bold">==</span><span style="color: #A5D6FF">0</span><span style="color: #E6EDF3">:</span>
+    <span style="color: #E6EDF3">print(i,</span> <span style="color: #A5D6FF">&quot;is even&quot;</span><span style="color: #E6EDF3">)</span>
+</pre></div>
+
+      <h6>here is my sourcecode link" <a href="https://github.com/the-m-files/Python-devlogs/blob/main/miscellaneous-loops.py">My github sourcecode</a></h6>
+
+      <div class="topic-card">
+        <h3 class="topic">Lists Basic</h3>
+        <p class="explain">Lists are exactly like what they sound like. they are just lists, that can contain almost any object in them, have a lot of aplication uses and are mostly a begginers guide to more advanced datastructures.</p>
+        <!-- HTML generated using hilite.me --><div style="background: #0d1117; overflow:auto;width:auto;border:solid gray;border-width:.1em .1em .1em .8em;padding:.2em .6em;"><pre style="margin: 0; line-height: 125%;"><span></span><span style="color: #8B949E; font-style: italic">#lists</span>
+<span style="color: #8B949E; font-style: italic">#lists are the most basic and begginer friendliest type of iterable, </span>
+
+<span style="color: #8B949E; font-style: italic">#to make a list here is how you define it:</span>
+
+<span style="color: #E6EDF3">mylist</span> <span style="color: #FF7B72; font-weight: bold">=</span> <span style="color: #E6EDF3">[</span><span style="color: #A5D6FF">1</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">2</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">3</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">4</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">5</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">6</span><span style="color: #E6EDF3">]</span> <span style="color: #8B949E; font-style: italic">#a list can have multiple same characters and be any legnth long and can be dynamically updated. </span>
+
+<span style="color: #8B949E; font-style: italic">#to get the n-th item of a list, you can use the basic syntax like this:</span>
+
+<span style="color: #E6EDF3">print(mylist[</span><span style="color: #A5D6FF">0</span><span style="color: #E6EDF3">])</span> <span style="color: #8B949E; font-style: italic">#lists start counting from 0.</span>
+
+<span style="color: #8B949E; font-style: italic">#to add something to your list you can use the append method. </span>
+
+<span style="color: #E6EDF3">mylist</span><span style="color: #FF7B72; font-weight: bold">.</span><span style="color: #E6EDF3">append(</span><span style="color: #A5D6FF">7</span><span style="color: #E6EDF3">)</span> <span style="color: #8B949E; font-style: italic">#append basically adds whatever value you give it to the end of the list.</span>
+<span style="color: #8B949E; font-style: italic">#to be honost lists can contain anything:</span>
+
+<span style="color: #E6EDF3">random</span> <span style="color: #FF7B72; font-weight: bold">=</span> <span style="color: #E6EDF3">[</span><span style="color: #A5D6FF">2</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">&quot;banana&quot;</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">&quot;monkey&quot;</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">42</span><span style="color: #E6EDF3">,</span> <span style="color: #79C0FF">True</span><span style="color: #E6EDF3">,</span> <span style="color: #79C0FF">False</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">0</span><span style="color: #E6EDF3">,</span> <span style="color: #E6EDF3">[</span><span style="color: #A5D6FF">31</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">23</span> <span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">4</span><span style="color: #E6EDF3">]]</span> <span style="color: #8B949E; font-style: italic">#yeah, lists can contain other lists too. and other datatypes. </span>
+
+<span style="color: #8B949E; font-style: italic">#to replace something in a list we can also use a similar syntax like this:</span>
+<span style="color: #E6EDF3">mylist[</span><span style="color: #A5D6FF">3</span><span style="color: #E6EDF3">]</span> <span style="color: #FF7B72; font-weight: bold">=</span> <span style="color: #A5D6FF">&quot;this position has been replaced&quot;</span> 
+<span style="color: #E6EDF3">print(mylist[</span><span style="color: #A5D6FF">3</span><span style="color: #E6EDF3">])</span>
+
+<span style="color: #8B949E; font-style: italic">#to merge two different lists, we can simply use the add operator</span>
+<span style="color: #E6EDF3">print(mylist</span><span style="color: #FF7B72; font-weight: bold">+</span><span style="color: #E6EDF3">random)</span>
+
+<span style="color: #8B949E; font-style: italic">#to insert an element in a specific position we can use the insert property</span>
+
+<span style="color: #E6EDF3">mylist</span><span style="color: #FF7B72; font-weight: bold">.</span><span style="color: #E6EDF3">insert(</span><span style="color: #A5D6FF">2</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">&quot;this was inserted at line 28&quot;</span><span style="color: #E6EDF3">)</span>
+
+
+  
+</pre>
+        </div>
+<h6>Source code is from my repo:<a href="miscellaneous-basic-list-stuff.py">link to github page</a> </h6>
+      </div>
+
+      <div class="topic-card">
+        <h3 class="topic">Sets</h3>
+        <p class="explain">Sets originate from a mathematical standpoint. A set in mathamatics is basically a group elements or objects that all have something in common(yes nothing in common is something too). Meaning that sets can't have elements or objects that repeat or there aren't any indexes. they have their own operation systems but i am not going to cover those because those are not begginer level even though they are easy.</p>
+        <!-- HTML generated using hilite.me --><div style="background: #0d1117; overflow:auto;width:auto;border:solid gray;border-width:.1em .1em .1em .8em;padding:.2em .6em;"><pre style="margin: 0; line-height: 125%;"><span></span><span style="color: #8B949E; font-style: italic">#alrighto, we are at sets now!</span>
+
+<span style="color: #8B949E; font-style: italic">#so sets in python are basically just a combination of unordered items, meaning that they don&#39;t have</span>
+<span style="color: #8B949E; font-style: italic">#index values.</span>
+
+<span style="color: #8B949E; font-style: italic">#these are the requirements of a set:</span>
+
+<span style="color: #8B949E; font-style: italic">#1.) their values have to be hashable(meaning be able to be decoded or immutable)</span>
+<span style="color: #8B949E; font-style: italic">#2.) they can&#39;t have duplicates</span>
+<span style="color: #8B949E; font-style: italic">#3.) they have higher memory requirements because they use dict like structures within them</span>
+
+<span style="color: #8B949E; font-style: italic">#to add an element in a set we can do this:</span>
+
+<span style="color: #E6EDF3">myset</span> <span style="color: #FF7B72; font-weight: bold">=</span> <span style="color: #E6EDF3">set(</span><span style="color: #A5D6FF">1</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">3</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">4</span><span style="color: #E6EDF3">)</span>
+
+<span style="color: #8B949E; font-style: italic">#myset = {1, 3, 4} works too.</span>
+
+<span style="color: #E6EDF3">myset</span><span style="color: #FF7B72; font-weight: bold">.</span><span style="color: #E6EDF3">add(</span><span style="color: #A5D6FF">5</span><span style="color: #E6EDF3">)</span> <span style="color: #8B949E; font-style: italic">#this is going to be placed randomly because sets don&#39;t have indexes</span>
+
+<span style="color: #E6EDF3">print(myset)</span>
+
+<span style="color: #8B949E; font-style: italic">#to add multile items at once we can use the update method:</span>
+
+<span style="color: #E6EDF3">myset</span><span style="color: #FF7B72; font-weight: bold">.</span><span style="color: #E6EDF3">update([</span><span style="color: #A5D6FF">11</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">34</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">42</span><span style="color: #E6EDF3">])</span> <span style="color: #8B949E; font-style: italic">#has to be similar to lists</span>
+
+<span style="color: #8B949E; font-style: italic">#to remove something there are two choices:</span>
+<span style="color: #E6EDF3">nums</span> <span style="color: #FF7B72; font-weight: bold">=</span> <span style="color: #E6EDF3">{</span><span style="color: #A5D6FF">10</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">20</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">30</span><span style="color: #E6EDF3">}</span>
+
+<span style="color: #E6EDF3">nums</span><span style="color: #FF7B72; font-weight: bold">.</span><span style="color: #E6EDF3">discard(</span><span style="color: #A5D6FF">99</span><span style="color: #E6EDF3">)</span>  <span style="color: #8B949E; font-style: italic"># No error</span>
+<span style="color: #E6EDF3">nums</span><span style="color: #FF7B72; font-weight: bold">.</span><span style="color: #E6EDF3">remove(</span><span style="color: #A5D6FF">20</span><span style="color: #E6EDF3">)</span>   <span style="color: #8B949E; font-style: italic"># Removes 20; nums is now {10, 30}</span>
+</pre></div>
+<h6>Source code is from my repo:<a href="miscellaneous-sets.py">link to github page</a> </h6>
+      </div>
+    </div>
+
+    <div class="topic-card">
+      <h3 class="topic">Tuples</h3>
+      <p class="explainer">
+        Tuples in python are basically a group of elements in a ceratin order, thats all they are. They also happen to be hashable and are heterogenous(they can store other datatypes).
+      </p>
+      <!-- HTML generated using hilite.me --><div style="background: #0d1117; overflow:auto;width:auto;border:solid gray;border-width:.1em .1em .1em .8em;padding:.2em .6em;"><pre style="margin: 0; line-height: 125%;"><span></span><span style="color: #8B949E; font-style: italic">#this is about tuples basically</span>
+
+<span style="color: #8B949E; font-style: italic">#here are the requirements to be a tuple:</span>
+
+<span style="color: #8B949E; font-style: italic">#can&#39;t change or alter once created</span>
+<span style="color: #8B949E; font-style: italic">#meaning it isn&#39;t immutable</span>
+
+<span style="color: #8B949E; font-style: italic"># Standard tuple</span>
+<span style="color: #E6EDF3">coordinates</span> <span style="color: #FF7B72; font-weight: bold">=</span> <span style="color: #E6EDF3">(</span><span style="color: #A5D6FF">34.05</span><span style="color: #E6EDF3">,</span> <span style="color: #FF7B72; font-weight: bold">-</span><span style="color: #A5D6FF">118.24</span><span style="color: #E6EDF3">)</span>
+
+<span style="color: #8B949E; font-style: italic"># Tuple without parentheses (tuple packing)</span>
+<span style="color: #E6EDF3">user</span> <span style="color: #FF7B72; font-weight: bold">=</span> <span style="color: #A5D6FF">&quot;the-m-files&quot;</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">14</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">&quot;Software Engineer&quot;</span>
+
+<span style="color: #8B949E; font-style: italic"># Single-item tuple (requires a trailing comma)</span>
+<span style="color: #E6EDF3">single_item</span> <span style="color: #FF7B72; font-weight: bold">=</span> <span style="color: #E6EDF3">(</span><span style="color: #A5D6FF">&quot;retron&quot;</span><span style="color: #E6EDF3">,)</span>
+
+<span style="color: #8B949E; font-style: italic"># Tuple unpacking into separate variables</span>
+<span style="color: #E6EDF3">lat,</span> <span style="color: #E6EDF3">lon</span> <span style="color: #FF7B72; font-weight: bold">=</span> <span style="color: #E6EDF3">coordinates</span>
+<span style="color: #E6EDF3">print(lat)</span>  <span style="color: #8B949E; font-style: italic"># Output: 34.05</span>
+</pre></div>
+<h6>here is my sourcecode on github:<a href="https://github.com/the-m-files/Python-devlogs/blob/miscellaneous/miscellaneous-basic-tuples.py">click to open</a></h6>
+    </div>
+
+    <div class="topic-card">
+      <h3 class="topic">Dictionaries(dict)</h3>
+      <p class="explainer">
+        In python there is a datatype called a dictionary, a dictionary is supposed to store key-value pairs and retrieve the value if you give it the key. They are called hashmaps or hashtables in other langauges because they use a hash to calculate where th item is in memory. They take a lot of memory than lists but are really fast even if there are a million items
+      </p>
+      <!-- HTML generated using hilite.me --><div style="background: #0d1117; overflow:auto;width:auto;border:solid gray;border-width:.1em .1em .1em .8em;padding:.2em .6em;"><pre style="margin: 0; line-height: 125%;"><span></span><span style="color: #8B949E; font-style: italic">#dicts are literally just real life dicts but they work a bit differently</span>
+
+<span style="color: #8B949E; font-style: italic">#here are the quilifactions to a dict:</span>
+
+<span style="color: #8B949E; font-style: italic">#1.) dicts don&#39;t have index values, they are sorted by key-value pairs.</span>
+<span style="color: #E6EDF3">mydict</span> <span style="color: #FF7B72; font-weight: bold">=</span> <span style="color: #E6EDF3">{</span><span style="color: #A5D6FF">&quot;home&quot;</span><span style="color: #E6EDF3">:</span><span style="color: #A5D6FF">12</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">&quot;games&quot;</span><span style="color: #E6EDF3">:</span><span style="color: #A5D6FF">2</span><span style="color: #E6EDF3">}</span>
+
+<span style="color: #8B949E; font-style: italic">#to add something to a dict we can use these handy syntaxes:</span>
+
+<span style="color: #E6EDF3">mydict[</span><span style="color: #A5D6FF">&quot;play&quot;</span><span style="color: #E6EDF3">]</span> <span style="color: #FF7B72; font-weight: bold">=</span> <span style="color: #A5D6FF">14</span>
+
+<span style="color: #8B949E; font-style: italic">#we can also use the setdefault method to get some value from a dictionary but also add it on the fly</span>
+
+<span style="color: #E6EDF3">mydict</span><span style="color: #FF7B72; font-weight: bold">.</span><span style="color: #E6EDF3">setdefault(</span><span style="color: #A5D6FF">&quot;math&quot;</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">0</span><span style="color: #E6EDF3">)</span> <span style="color: #8B949E; font-style: italic">#finds math if finds it then returns that value, if not then return 0</span>
+<span style="color: #8B949E; font-style: italic">#also would add the value math:0 to the dict on the fly so the next time it doesn&#39;t add it.</span>
+
+<span style="color: #8B949E; font-style: italic">#to remove something from a dict we can use the pop method or remove method</span>
+
+<span style="color: #8B949E; font-style: italic">#i know I said that the dict doesn&#39;t have an index, but python uses an internal index value list to calculate stuff</span>
+<span style="color: #8B949E; font-style: italic">#here is how pop would work:</span>
+
+<span style="color: #E6EDF3">subjects</span> <span style="color: #FF7B72; font-weight: bold">=</span> <span style="color: #E6EDF3">{</span>
+    <span style="color: #A5D6FF">&quot;math&quot;</span><span style="color: #E6EDF3">:</span><span style="color: #A5D6FF">2</span><span style="color: #E6EDF3">,</span>
+    <span style="color: #A5D6FF">&quot;ela&quot;</span><span style="color: #E6EDF3">:</span><span style="color: #A5D6FF">2</span><span style="color: #E6EDF3">,</span>
+    <span style="color: #A5D6FF">&quot;science&quot;</span><span style="color: #E6EDF3">:</span><span style="color: #A5D6FF">1</span><span style="color: #E6EDF3">,</span>
+    <span style="color: #A5D6FF">&quot;music&quot;</span><span style="color: #E6EDF3">:</span><span style="color: #A5D6FF">0.5</span><span style="color: #E6EDF3">,</span>
+<span style="color: #E6EDF3">}</span>
+
+<span style="color: #E6EDF3">subjects</span><span style="color: #FF7B72; font-weight: bold">.</span><span style="color: #E6EDF3">pop(</span><span style="color: #FF7B72; font-weight: bold">-</span><span style="color: #A5D6FF">1</span><span style="color: #E6EDF3">)</span> <span style="color: #8B949E; font-style: italic">#removes the last item</span>
+
+<span style="color: #E6EDF3">print(subjects)</span>
+
+<span style="color: #8B949E; font-style: italic">#to add multiple elements to a dict, we can use the update method similar to the lists</span>
+
+<span style="color: #E6EDF3">subjects</span><span style="color: #FF7B72; font-weight: bold">.</span><span style="color: #E6EDF3">update({</span><span style="color: #A5D6FF">&quot;health&quot;</span><span style="color: #E6EDF3">:</span><span style="color: #A5D6FF">0.2</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">&quot;robotics&quot;</span><span style="color: #E6EDF3">:</span><span style="color: #A5D6FF">1.3</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">&quot;PE&quot;</span><span style="color: #E6EDF3">:</span><span style="color: #A5D6FF">2.1</span><span style="color: #E6EDF3">})</span>
+
+<span style="color: #E6EDF3">print(subjects)</span>
+</pre></div>
+<div class="topic-card">
+  <h3 class="topic">Generator Objects</h3>
+  <p class="explainer">In python a generator object is a memory location that holds data. It loads the data lazily meaning that it only goes and gets it when you request it, We can't read a generator object with our eyes we need to unpack it or keep requesting stuff.</p>
+  <!-- HTML generated using hilite.me --><div style="background: #0d1117; overflow:auto;width:auto;border:solid gray;border-width:.1em .1em .1em .8em;padding:.2em .6em;"><pre style="margin: 0; line-height: 125%;"><span></span><span style="color: #8B949E; font-style: italic">#A generator object basically loads items lazily, meaning it only gives it upon request.</span>
+<span style="color: #8B949E; font-style: italic">#you just can&#39;t read a generator object by looking at it because it is just a memory address</span>
+<span style="color: #8B949E; font-style: italic">#you have to unpack it or get a certain value.</span>
+
+<span style="color: #8B949E; font-style: italic">#here is an example of a generator object</span>
+
+<span style="color: #8B949E; font-style: italic">#dont worry about this function, you will understand it later</span>
+<span style="color: #FF7B72">def</span><span style="color: #6E7681"> </span><span style="color: #D2A8FF; font-weight: bold">square</span><span style="color: #E6EDF3">(input):</span>
+  <span style="color: #FF7B72">for</span> <span style="color: #E6EDF3">i</span> <span style="color: #FF7B72; font-weight: bold">in</span> <span style="color: #E6EDF3">range(</span><span style="color: #A5D6FF">0</span><span style="color: #E6EDF3">,</span> <span style="color: #E6EDF3">input</span><span style="color: #FF7B72; font-weight: bold">+</span><span style="color: #A5D6FF">1</span><span style="color: #E6EDF3">):</span>
+    <span style="color: #FF7B72">yield</span> <span style="color: #E6EDF3">i</span><span style="color: #FF7B72; font-weight: bold">**</span><span style="color: #A5D6FF">2</span> <span style="color: #8B949E; font-style: italic">#this is what makes the generator object instead of return</span>
+
+<span style="color: #E6EDF3">generator</span> <span style="color: #FF7B72; font-weight: bold">=</span> <span style="color: #E6EDF3">square(</span><span style="color: #A5D6FF">10</span><span style="color: #E6EDF3">)</span>
+<span style="color: #E6EDF3">print(generator)</span>
+<span style="color: #E6EDF3">print(next(generator))</span> <span style="color: #8B949E; font-style: italic">#requests the value and goes and gets it</span>
+<span style="color: #E6EDF3">print(next(generator))</span>
+<span style="color: #E6EDF3">print(next(generator))</span>
+
+<span style="color: #8B949E; font-style: italic">#this is obviously a bad way becuase it is taking to much work.</span>
+<span style="color: #8B949E; font-style: italic">#we can unpack this into a list and print it all out at the same time:</span>
+
+<span style="color: #E6EDF3">print(list(generator))</span>
+</pre></div>
+<h6>here is my github sourcecode: <a href="https://github.com/the-m-files/Python-devlogs/blob/miscellaneous/miscellaneous-basic-generator.py">Click To Open</a></h6>
+</div>
+    </div>
+
+    <div class="topic-card">
+      <h3 class="topic">Functions</h3>
+      <p class="explainer">Finally, we are at the last part. This is where we will be going over functions very briefly(not that deeply) and make our own custom functions while learning how they work</p>
+      <p class="explainer">In python a function is only ran when it is invoked with its respected arguments. Meaning you can store a function to a variable and then invoke the variable which will run the function. This is object oriented programming side but we will stop here before it gets too complex</p>
+      <!-- HTML generated using hilite.me --><div style="background: #0d1117; overflow:auto;width:auto;border:solid gray;border-width:.1em .1em .1em .8em;padding:.2em .6em;"><pre style="margin: 0; line-height: 125%;"><span></span><span style="color: #8B949E; font-style: italic">#Today we are continueing our last lesson. and learning about mostly two things. The &quot;return&quot; keyword and default function values</span>
+
+<span style="color: #8B949E; font-style: italic">#to understand why we need the return value here is a good example:</span>
+
+<span style="color: #FF7B72">def</span><span style="color: #6E7681"> </span><span style="color: #D2A8FF; font-weight: bold">add</span><span style="color: #E6EDF3">(a,b):</span>
+    <span style="color: #E6EDF3">print(a</span><span style="color: #FF7B72; font-weight: bold">+</span><span style="color: #E6EDF3">b)</span>
+
+<span style="color: #E6EDF3">print(add(</span><span style="color: #A5D6FF">1</span><span style="color: #E6EDF3">,</span><span style="color: #A5D6FF">1</span><span style="color: #E6EDF3">))</span>
+
+<span style="color: #8B949E; font-style: italic"># when you runn this you could see that it returned &quot;none&quot;</span>
+<span style="color: #8B949E; font-style: italic">#but running the same function bellow will give you 1+1</span>
+
+<span style="color: #FF7B72">def</span><span style="color: #6E7681"> </span><span style="color: #D2A8FF; font-weight: bold">add</span><span style="color: #E6EDF3">(a,b):</span>
+    <span style="color: #FF7B72">return</span> <span style="color: #E6EDF3">a</span><span style="color: #FF7B72; font-weight: bold">+</span><span style="color: #E6EDF3">b</span>
+<span style="color: #E6EDF3">print(add(</span><span style="color: #A5D6FF">1</span><span style="color: #E6EDF3">,</span><span style="color: #A5D6FF">1</span><span style="color: #E6EDF3">))</span>
+
+<span style="color: #8B949E; font-style: italic"># in python if you don&#39;t give a value for every attribute to a function it will raise errors. to stop this we can set a default value like this:</span>
+
+<span style="color: #FF7B72">def</span><span style="color: #6E7681"> </span><span style="color: #D2A8FF; font-weight: bold">multiply</span><span style="color: #E6EDF3">(a</span><span style="color: #FF7B72; font-weight: bold">=</span><span style="color: #A5D6FF">1</span><span style="color: #E6EDF3">,b</span><span style="color: #FF7B72; font-weight: bold">=</span><span style="color: #A5D6FF">1</span><span style="color: #E6EDF3">):</span>
+    <span style="color: #FF7B72">return</span> <span style="color: #E6EDF3">a</span><span style="color: #FF7B72; font-weight: bold">*</span><span style="color: #E6EDF3">b</span>
+
+<span style="color: #E6EDF3">print(multiply(</span><span style="color: #A5D6FF">3</span><span style="color: #E6EDF3">))</span>
+
+<span style="color: #8B949E; font-style: italic">#Bonus!</span>
+<span style="color: #8B949E; font-style: italic">#It is also possible to specify the type of an attribute to a function,</span>
+<span style="color: #8B949E; font-style: italic">#look bellow for to see how it is done</span>
+
+<span style="color: #FF7B72">def</span><span style="color: #6E7681"> </span><span style="color: #D2A8FF; font-weight: bold">repeat_str</span><span style="color: #E6EDF3">(word,</span> <span style="color: #E6EDF3">times):</span>
+    <span style="color: #FF7B72">return</span> <span style="color: #E6EDF3">word</span><span style="color: #FF7B72; font-weight: bold">*</span><span style="color: #E6EDF3">times</span>
+
+<span style="color: #E6EDF3">print(repeat_str(</span><span style="color: #A5D6FF">&#39;Hello world&#39;</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">4</span><span style="color: #E6EDF3">))</span>
+
+<span style="color: #8B949E; font-style: italic">#the function above is practically just a reg function</span>
+
+<span style="color: #FF7B72">def</span><span style="color: #6E7681"> </span><span style="color: #D2A8FF; font-weight: bold">repeat_str</span><span style="color: #E6EDF3">(word:str,</span> <span style="color: #E6EDF3">times:int)</span> <span style="color: #FF7B72; font-weight: bold">-&gt;</span> <span style="color: #E6EDF3">str:</span>
+    <span style="color: #FF7B72">return</span> <span style="color: #E6EDF3">word</span><span style="color: #FF7B72; font-weight: bold">*</span><span style="color: #E6EDF3">times</span>
+<span style="color: #E6EDF3">print(repeat_str(</span><span style="color: #A5D6FF">&quot;Classified_str&quot;</span><span style="color: #E6EDF3">,</span> <span style="color: #A5D6FF">4</span><span style="color: #E6EDF3">))</span>
+
+<span style="color: #8B949E; font-style: italic"># by adding &quot;:&quot; after the attrubute you can specify what type of value you are expecting and adding -&gt; lets you decide what type of value the function will give back</span>
+</pre></div>
+<h6> here is my github sourcecode link: <a href="https://github.com/the-m-files/Python-devlogs/blob/main/Day3-Function-cont.py">Click to open</a></h6>
+    </div>
+  </body>
+</html>
