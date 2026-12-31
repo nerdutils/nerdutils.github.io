@@ -2,7 +2,7 @@
 layout: post
 title: I dunno
 description: Happy Holidays???
-tags: [Fun]
+tags: [sun]
 style: fill
 color: success
 ---
