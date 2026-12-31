@@ -1,9 +1,9 @@
 # Python For Noobs
-
-[Home](index.html) [Other Useful Sources](other_sources.html) [About The Author](author.html)
-
-
-
+---
+layout: page
+title: About
+permalink: /about/
+---
 <!-- if-else conditions, scope, loops, iterable items(lists, dicts, sets, tuples ), iterable functions, generator objects, functions, ternary functions, list comprehension, lambda functions-->
 
 1. Datatypes
