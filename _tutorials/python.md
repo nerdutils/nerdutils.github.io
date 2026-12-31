@@ -5,6 +5,8 @@ permalink: /python/
 tools: [Python]
 description: Learn Python Even if you are an absolute Noob. Includes all of the basics, with completely RELATABLE examples that you can imply to real life. You don't even have to be a nerd! 
 ---
+# Python for noobs
+This a comprehensive python guide. Very easy to follow. Very *__Relatable__* Situations. 
 ## Data-types
 
 Datatypes are basically forms of data used in a programming language. To put it simply, humans can understand about three: boolean, integer and linguistic. Python on the other hand uses: int(integers), float(decimal-numbers), bool(truth/false), lists, sets, tuples, dicts, generator and much more. To be specific it uses 15.
