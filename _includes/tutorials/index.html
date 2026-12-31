@@ -1,0 +1,23 @@
+<div class="card-columns m-3 mt-5">
+
+  {% for tutorial in site.tutorials %}
+
+    {%- assign tutorial_id    = tutorial.name | slugify -%}
+    {%- assign tutorial_img   = tutorial.image -%}
+    {%- assign tutorial_name  = tutorial.name -%}
+    {%- assign tutorial_desc  = tutorial.description -%}
+    {%- assign tutorial_tools = tutorial.tools -%}
+
+    {%- if tutorial.external_url -%}
+      {%- assign tutorial_url = tutorial.external_url -%}
+      {%- assign external = true -%}
+    {%- else -%}
+      {%- assign tutorial_url = tutorial.url | relative_url -%}
+      {%- assign external = false -%}
+    {%- endif -%}
+
+    {% include tutorials/tutorial-card.html %}
+
+  {% endfor %}
+
+</div>

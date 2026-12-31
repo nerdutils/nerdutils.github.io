@@ -1,0 +1,20 @@
+<div class="wow animated fadeIn" data-wow-delay=".15s">
+  <a href="{{ tutorial_url }}" class="project card text-themed"
+     {%- if external and site.open_new_tab -%} target="_blank" {%- endif -%}>
+    {%- if tutorial_img -%}
+    <img id="{{ tutorial_id }}-img" class="card-img-top"
+         src="{{ tutorial_img }}" alt="{{ tutorial_name }}" />
+    {%- endif -%}
+    <div class="card-body">
+      <h5 id="{{ tutorial_id }}-name" class="card-title">
+        {{ tutorial_name }}
+      </h5>
+      <p id="{{ tutorial_id }}-desc" class="card-text">{{ tutorial_desc }}</p>
+      <p id="{{ tutorial_id }}-tools" class="card-text">
+        {%- for tool in tutorial_tools -%}
+        <span class="badge badge-pill text-primary border border-primary ml-1">{{ tool }}</span>
+        {%- endfor -%}
+      </p>
+    </div>
+  </a>
+</div>
