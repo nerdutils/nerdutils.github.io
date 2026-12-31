@@ -1,9 +1,9 @@
-# Python For Noobs
 ---
 layout: page
-title: About
-permalink: /about/
+title: Python For Noobs - .md
+permalink: /python_md/
 ---
+# Python For Noobs
 <!-- if-else conditions, scope, loops, iterable items(lists, dicts, sets, tuples ), iterable functions, generator objects, functions, ternary functions, list comprehension, lambda functions-->
 
 1. Datatypes
