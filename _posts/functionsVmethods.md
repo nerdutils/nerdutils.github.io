@@ -23,3 +23,4 @@ somefunc(2, "slaps") #functions are always called like this
 print("lol".upper()) #they are always called by using the dot because of them being built into the objects
 
 #you will get this if you new OOP(object oriented programming_
+```
