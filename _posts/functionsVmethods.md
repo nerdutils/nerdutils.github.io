@@ -4,7 +4,6 @@ title: Functions VS Methods in python
 description: Happy Holidays???
 tags: [Python]
 style: fill
-color: yellow
 ---
 
 #Functions VS Methods
