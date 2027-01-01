@@ -2,8 +2,8 @@
 layout: post
 title: Functions VS Methods in python
 description: Happy Holidays???
-tags: [Python]
 style: fill
+color: success
 ---
 
 #Functions VS Methods
