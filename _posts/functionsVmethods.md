@@ -13,7 +13,7 @@ The main difference is that methods can only be inflicted on the object rather t
 
 Here is a comprehensive example:
 
-```
+```python
 def somefunc(a, b):
   return "you gave me " a, b
 
