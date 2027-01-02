@@ -20,6 +20,7 @@ nav_exclude:                                 # Pages to exclude from the top nav
   - pages/tags.html
   - pages/404.html
   - pages/index.md
+  - pages/devstest.md
 
 
 ### Author Info ###
