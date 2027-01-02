@@ -3,8 +3,8 @@ layout: post
 title: I dunno
 description: Happy Holidays???
 tags: [sun]
-style: fill
-color: success
+style: border
+color: info
 ---
 
 # Happy Christmas
